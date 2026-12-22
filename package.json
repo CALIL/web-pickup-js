@@ -21,7 +21,7 @@
   "homepage": "https://github.com/CALIL/web-pickup-js#readme",
   "devDependencies": {
     "cpx2": "^9.1.1",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "overrides": {
     "minimatch": "^11.0.10",
